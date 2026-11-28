@@ -11,7 +11,7 @@
 
 </div>
 
-> **Stop 3 of 5 · KNOW · the Steep.** Seeing is not knowing. This stop retrieves evidence and will not answer without citing it. Previous: [sentinel](https://github.com/aryankhanna1409/sentinel). Next: [nexus](https://github.com/aryankhanna1409/nexus). See [the whole loop](https://github.com/aryankhanna1409).
+> **Stop 3 of 5 · KNOW.** Seeing is not knowing. This stop retrieves evidence and will not answer without citing it. Previous: [sentinel](https://github.com/aryankhanna1409/sentinel). Next: [nexus](https://github.com/aryankhanna1409/nexus). See [the whole loop](https://github.com/aryankhanna1409).
 
 ---
 
@@ -198,8 +198,8 @@ The offline fixtures use **real** CIKs, tickers and CUSIPs. Fundamentals and pri
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/loop-light.svg" /><img src="assets/loop.svg" width="100%" alt="finintel is one pour in a loop: move, see, know, act, ship" /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/loop-light.svg" /><img src="assets/loop.svg" width="100%" alt="finintel is one stop in a loop: move, see, know, act, ship" /></picture>
 
-<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five pours, from robots to AI systems.</sub>
+<sub>Part of <a href="https://github.com/aryankhanna1409">Aryan Khanna's portfolio</a>: one loop, five stops, from robots to AI systems.</sub>
 
 </div>
