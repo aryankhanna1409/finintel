@@ -11,7 +11,7 @@
 
 </div>
 
-> **Stop 3 of 5 · KNOW.** Seeing is not knowing. This stop retrieves evidence and will not answer without citing it. Previous: [sentinel](https://github.com/aryankhanna1409/sentinel). Next: [nexus](https://github.com/aryankhanna1409/nexus). See [the whole loop](https://github.com/aryankhanna1409).
+> **Stop 3 of 5 · KNOW.** Seeing is not knowing. This stop retrieves evidence and will not answer without citing it. Previous: [sentinel](https://github.com/aryankhanna1409/sentinel). Next: [nexus](https://github.com/aryankhanna1409/side-quests/tree/main/nexus). See [the whole loop](https://github.com/aryankhanna1409).
 
 ---
 
